@@ -1,6 +1,6 @@
 # Hi, I'm Adriano 👋
 
-Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I enjoy learning by building, breaking, documenting, and reproducing practical scenarios.
+Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I enjoy learning by documenting practical challenges and building a strong foundation in security.
 
 ## 🔐 Areas of Interest
 
@@ -13,9 +13,9 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 
 ## 🧪 Featured Projects
 
-- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
-- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation techniques.
-- [Cybersecurity Labs](https://github.com/adribor/cybersecurity-labs) — Structured hands-on exercises for practicing security concepts in controlled environments.
+- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Solutions and notes for the Bandit wargame, covering Linux fundamentals, SSH, data analysis, Git, and shell automation.
+- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Solutions and notes on binary inspection, SUID binaries, environment variables, symbolic links, and privilege escalation.
+- [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Solutions and personal notes for the Krypton wargame, focused on cryptography challenges.
 
 ## 🛠️ Tools and Technologies
 
