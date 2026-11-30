@@ -11,11 +11,39 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 - Secure scripting and automation
 - Embedded systems and IoT security
 
-## 🧪 Featured Projects
+## 🧪 OverTheWire Journey
 
-- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Solutions and notes for the Bandit wargame, covering Linux fundamentals, SSH, data analysis, Git, and shell automation.
-- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Solutions and notes on binary inspection, SUID binaries, environment variables, symbolic links, and privilege escalation.
-- [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Solutions and personal notes for the Krypton wargame, focused on cryptography challenges.
+### Bandit
+
+- Linux command-line fundamentals and navigation
+- File permissions, ownership, and hidden files
+- SSH and remote server access
+- Text processing and data analysis
+- Git, shell scripting, and automation
+- Encoding, compression, network connections, and environment variables
+
+### Leviathan
+
+- Binary and executable analysis
+- SUID/SGID binaries and privilege escalation concepts
+- Symbolic and hard links
+- Environment variables and process behavior
+- Debugging with tools such as `ltrace` and `strings`
+- Secure application behavior and common Linux misconfigurations
+
+### Krypton
+
+- Classical cryptography and cipher analysis
+- Frequency analysis and substitution ciphers
+- Transposition and encoding techniques
+- Cracking simple cryptographic schemes
+- Pattern recognition and automated analysis
+
+## 📚 Featured Projects
+
+- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
+- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation concepts.
+- [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Cryptography challenges, cipher analysis, and automated decryption techniques.
 
 ## 🛠️ Tools and Technologies
 
