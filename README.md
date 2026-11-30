@@ -1,22 +1,23 @@
 # Hi, I'm Adriano 👋
 
-Computer Engineering student with a strong interest in **Linux, networking, and cybersecurity**. I enjoy hands-on learning through wargames, security labs, scripting, and practical documentation.
+Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I enjoy learning by building, breaking, documenting, and reproducing practical scenarios.
 
-## 🔐 Cybersecurity Interests
+## 🔐 Areas of Interest
 
-- Linux security and system administration
+- Linux system administration and hardening
 - Networking fundamentals and traffic analysis
 - Security Operations Center workflows
 - Vulnerability analysis and penetration testing
 - Secure scripting and automation
 - Embedded systems and IoT security
 
-## 🧪 Projects
+## 🧪 Featured Projects
 
-- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Personal solutions and notes covering Linux fundamentals, SSH, data analysis, Git, and shell automation.
-- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Technical notes about binary inspection, SUID binaries, environment variables, symbolic links, and command behavior.
+- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
+- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation techniques.
+- [Cybersecurity Labs](https://github.com/adribor/cybersecurity-labs) — Structured hands-on exercises for practicing security concepts in controlled environments.
 
-## 🛠️ Technologies and Tools
+## 🛠️ Tools and Technologies
 
 - **Languages:** Python, Bash, C, Java
 - **Systems:** Linux, Windows
@@ -25,12 +26,12 @@ Computer Engineering student with a strong interest in **Linux, networking, and 
 
 ## 🎯 Current Goals
 
-- Build a stronger foundation in networking and defensive security
-- Create reproducible blue-team and security automation projects
-- Develop practical incident-analysis and documentation skills
+- Strengthen networking and defensive security foundations
+- Build reproducible blue-team and security automation projects
+- Improve incident analysis and technical documentation skills
 - Prepare for cybersecurity internships and entry-level security roles
 
-## 📫 Get in Touch
+## 📫 Contact
 
 - GitHub: [github.com/adribor](https://github.com/adribor)
 
