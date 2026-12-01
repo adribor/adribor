@@ -1,6 +1,6 @@
 # Hi, I'm Adriano 👋
 
-Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I enjoy learning by documenting practical challenges and building a strong foundation in security.
+Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I learn by building practical projects, solving wargames, and documenting each step.
 
 ## 🔐 Areas of Interest
 
@@ -18,9 +18,7 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 - Linux command-line fundamentals and navigation
 - File permissions, ownership, and hidden files
 - SSH and remote server access
-- Text processing and data analysis
-- Git, shell scripting, and automation
-- Encoding, compression, network connections, and environment variables
+- Text processing, Git, shell scripting, and automation
 
 ### Leviathan
 
@@ -28,7 +26,7 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 - SUID/SGID binaries and privilege escalation concepts
 - Symbolic and hard links
 - Environment variables and process behavior
-- Debugging with tools such as `ltrace` and `strings`
+- Debugging with `ltrace`, `strings`, and GDB
 - Secure application behavior and common Linux misconfigurations
 
 ### Krypton
@@ -36,11 +34,11 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 - Classical cryptography and cipher analysis
 - Frequency analysis and substitution ciphers
 - Transposition and encoding techniques
-- Cracking simple cryptographic schemes
-- Pattern recognition and automated analysis
+- Automated decryption and pattern recognition
 
 ## 📚 Featured Projects
 
+- [Honeypot](https://github.com/adribor/honeypot) — Python-based security experiment for observing and analyzing suspicious activity.
 - [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
 - [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation concepts.
 - [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Cryptography challenges, cipher analysis, and automated decryption techniques.
