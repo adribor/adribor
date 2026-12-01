@@ -59,5 +59,6 @@ Documented solutions and technical notes from practical wargames:
 ## 📫 Contact
 
 - GitHub: [github.com/adribor](https://github.com/adribor)
+- Linkedin: [linkedin.com/adriano-b](https://www.linkedin.com/in/adriano-b-100881442)
 
 > I use GitHub to document what I learn, practice authorized security techniques, and build a transparent record of my cybersecurity journey.
