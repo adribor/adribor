@@ -1,6 +1,6 @@
 # Hi, I'm Adriano 👋
 
-Computer Engineering student focused on **Linux, networking, cybersecurity, and hands-on security labs**. I learn by building practical projects, solving wargames, and documenting each step.
+Computer Engineering student interested in **Linux, cybersecurity, networking, and hands-on security labs**. I learn by building practical projects, solving wargames, and documenting each step.
 
 ## 🔐 Areas of Interest
 
@@ -39,6 +39,7 @@ Computer Engineering student focused on **Linux, networking, cybersecurity, and 
 ## 📚 Featured Projects
 
 - [Honeypot](https://github.com/adribor/honeypot) — Python-based security experiment for observing and analyzing suspicious activity.
+- [2FA TOTP Generator](https://github.com/adribor/2FA-TOTP-generator) — Python implementation of a two-factor authentication system using time-based one-time passwords (TOTP).
 - [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
 - [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation concepts.
 - [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Cryptography challenges, cipher analysis, and automated decryption techniques.
