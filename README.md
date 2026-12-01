@@ -7,55 +7,53 @@ Computer Engineering student interested in **Linux, cybersecurity, networking, a
 - Linux system administration and hardening
 - Networking fundamentals and traffic analysis
 - Security Operations Center workflows
-- Vulnerability analysis and penetration testing
+- Vulnerability analysis and reverse engineering
 - Secure scripting and automation
 - Embedded systems and IoT security
 
-## 🧪 OverTheWire Journey
+## 🌟 Featured Projects
 
-### Bandit
+### 🛡️ [Honeypot](https://github.com/adribor/honeypot)
 
-- Linux command-line fundamentals and navigation
-- File permissions, ownership, and hidden files
-- SSH and remote server access
-- Text processing, Git, shell scripting, and automation
+A Python-based security project for detecting and logging suspicious network activity. It demonstrates hands-on experimentation with security monitoring and threat detection.
 
-### Leviathan
+### 🔑 [2FA TOTP Generator](https://github.com/adribor/2FA-TOTP-generator)
 
-- Binary and executable analysis
-- SUID/SGID binaries and privilege escalation concepts
-- Symbolic and hard links
-- Environment variables and process behavior
-- Debugging with `ltrace`, `strings`, and GDB
-- Secure application behavior and common Linux misconfigurations
+A Python implementation of a two-factor authentication system using time-based one-time passwords (TOTP).
 
-### Krypton
+### 📚 [OverTheWire Writeups](https://github.com/adribor)
 
-- Classical cryptography and cipher analysis
-- Frequency analysis and substitution ciphers
-- Transposition and encoding techniques
-- Automated decryption and pattern recognition
+Documented solutions and technical notes from practical wargames:
 
-## 📚 Featured Projects
-
-- [Honeypot](https://github.com/adribor/honeypot) — Python-based security experiment for observing and analyzing suspicious activity.
-- [2FA TOTP Generator](https://github.com/adribor/2FA-TOTP-generator) — Python implementation of a two-factor authentication system using time-based one-time passwords (TOTP).
-- [OverTheWire Bandit Writeups](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data analysis, Git, and shell automation.
-- [OverTheWire Leviathan Writeups](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, environment variables, symbolic links, and privilege escalation concepts.
-- [OverTheWire Krypton Writeups](https://github.com/adribor/overthewire-krypton-writeups) — Cryptography challenges, cipher analysis, and automated decryption techniques.
+- [Bandit](https://github.com/adribor/overthewire-bandit-writeups) — Linux fundamentals, SSH, data processing, Git, and shell automation
+- [Leviathan](https://github.com/adribor/overthewire-leviathan-writeups) — Binary analysis, SUID binaries, symbolic links, and privilege escalation concepts
+- [Krypton](https://github.com/adribor/overthewire-krypton-writeups) — Classical cryptography, cipher analysis, and automated decryption
 
 ## 🛠️ Tools and Technologies
 
 - **Languages:** Python, Bash, C, Java
-- **Systems:** Linux, Windows
-- **Security:** OverTheWire, Nmap, Wireshark, ltrace, strings
-- **Development:** Git, GitHub, Virtual Machines
+- **Operating systems:** Linux, Windows
+- **Security and analysis:** OverTheWire, Nmap, Wireshark, GDB, `ltrace`, `strings`
+- **Development:** Git, GitHub, virtual machines
+- **Automation:** Python scripting and Bash scripting
+- **Topics:** Authentication, cryptography, network traffic analysis, honeypots, privilege escalation
+
+## 🧪 Practical Security Work
+
+- Linux command-line fundamentals and system administration
+- File permissions, ownership, environment variables, and process behavior
+- SUID/SGID binaries and privilege escalation concepts
+- Binary and executable analysis
+- Classical cryptography and cipher analysis
+- Detection and logging of suspicious network activity
+- TOTP-based two-factor authentication
 
 ## 🎯 Current Goals
 
 - Strengthen networking and defensive security foundations
 - Build reproducible blue-team and security automation projects
-- Improve incident analysis and technical documentation skills
+- Improve reverse engineering and incident analysis skills
+- Expand my documented cybersecurity lab portfolio
 - Prepare for cybersecurity internships and entry-level security roles
 
 ## 📫 Contact
